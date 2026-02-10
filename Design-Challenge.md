@@ -14,7 +14,10 @@ Opdrachtgever: Cool Kunst en Cultuur [Overlegplatform Ad's](https://www.coolkuns
 ### Content
 [Huidige website]()  
 
+### Links
+[repository](https://github.com/fdnd-agency/instrumentenuitleen)  
 
+<!--
 ## Studentenwerk
 
 **Sprint 8: Server Side Rendering**  
@@ -27,8 +30,8 @@ Opdrachtgever: Cool Kunst en Cultuur [Overlegplatform Ad's](https://www.coolkuns
 | ... |	[repository](...)  |	[live site](...) |
 | ... |	[repository](...)  |	[live site](...) |
 | ... |	[repository](...)  |	[live site](...) |
+-->
 
-[repository](https://github.com/fdnd-agency/instrumentenuitleen)  
 
 
 
