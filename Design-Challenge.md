@@ -1,4 +1,4 @@
-# Instrumentenuitleen Preludefonds
+# Preludefonds Instrumentenuitleen
 Opdrachtgever: [Cool Kunst en Cultuur](https://www.coolkunstencultuur.nl/)
 
 **Design challenge: ontwerp en ontwikkel de instrumentenuitleentool van het Preludefonds**
