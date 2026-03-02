@@ -26,20 +26,17 @@ https://fdnd-agency.directus.app/items/preludefonds_instruments
 https://fdnd-agency.directus.app/items/preludefonds_photos   
 https://fdnd-agency.directus.app/items/preludefonds_log
 
-<!--
+
 ## Studentenwerk
 
-**Sprint 8: Server Side Rendering**  
+**Semester 2 - Data-Driven Web**
 
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
--->
+| Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
+| :----- | :----- | :----- | :----- | :----- |
+| Roxy | ... | ... | ... | ... |
+| Thomas | ... | ... | ... | ... |
+| Kate | ... | ... | ... | ... |
+| Khaleigh | ... | ... | ... | ... |
 
 
 
