@@ -7,6 +7,12 @@ De inventaris wordt nu slechts periodiek bijgehouden via Excel en losse inventar
 **Design challenge: ontwerp en ontwikkel de instrumentenuitleentool van het Preludefonds**
 
 
+## Epics semester 2
+
+### Uitleentool
+Ontwerp en ontwikkel een digitale instrumentenuitleentool, gericht op het registreren, uitlenen en beheren van muziekinstrumenten.
+
+
 ## Resources
 
 ### Design
