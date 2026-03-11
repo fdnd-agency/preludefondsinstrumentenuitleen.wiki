@@ -36,7 +36,7 @@ https://fdnd-agency.directus.app/items/preludefonds_log
 | Roxy | ... | ... | ... | ... |
 | Thomas | ... | ... | ... | ... |
 | Kate | ... | ... | ... | ... |
-| Khaleigh | ... | ... | ... | ... |
+| Kayleigh | ... | ... | ... | ... |
 
 
 
