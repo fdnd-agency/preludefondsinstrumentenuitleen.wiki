@@ -37,6 +37,7 @@ https://fdnd-agency.directus.app/items/preludefonds_log
 | Thomas | ... | ... | ... | ... |
 | Kate | ... | ... | ... | ... |
 | Kayleigh | ... | ... | ... | ... |
+| Julian | ... | ... | ... | ... |
 
 
 
