@@ -33,12 +33,10 @@ https://fdnd-agency.directus.app/items/preludefonds_log
 
 | Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
 | :----- | :----- | :----- | :----- | :----- |
-| Roxy | ... | ... | ... | ... |
-| Thomas | ... | ... | ... | ... |
-| Kate | ... | ... | ... | ... |
-| Kayleigh | ... | ... | ... | ... |
-| Julian | ... | ... | ... | ... |
-
-
+| Julian | [Sprint 8](https://github.com/JulianDavelaar/server-side-rendering-server-side-website) | ... | ... | ... |
+| Kate | [Sprint 8](https://github.com/Kitkatisvibing/server-side-rendering-server-side-website) | ... | ... | ... |
+| Kayleigh | [Sprint 8](https://github.com/Kayleighhhhh/server-side-rendering-server-side-website) | ... | ... | ... |
+| Roxy | [Sprint 8](https://github.com/Rox-Codelabs/server-side-rendering-server-side-website) | ... | ... | ... |
+| Thomas | [Sprint 8](https://github.com/ThomasSeisveld/server-side-rendering-server-side-website) | ... | ... | ... |
 
 
