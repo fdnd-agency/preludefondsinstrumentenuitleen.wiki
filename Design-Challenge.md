@@ -18,7 +18,6 @@ Ontwerp en ontwikkel een digitale instrumentenuitleentool, gericht op het regist
 ### Design
 [Huidige website](https://www.coolkunstencultuur.nl/)  
 
-
 ### Content
 
 **Directus API endpoints**  
@@ -26,17 +25,8 @@ https://fdnd-agency.directus.app/items/preludefonds_instruments
 https://fdnd-agency.directus.app/items/preludefonds_photos   
 https://fdnd-agency.directus.app/items/preludefonds_log
 
+###Prototype Pleasurable UI
 
-## Studentenwerk
 
-**Semester 2 - Data-Driven Web**
-
-| Naam | Sprint 8 | Sprint 9 | Sprint 10 | Sprint 11 | 
-| :----- | :----- | :----- | :----- | :----- |
-| Julian | [Sprint 8](https://github.com/JulianDavelaar/server-side-rendering-server-side-website) | ... | ... | ... |
-| Kate | [Sprint 8](https://github.com/Kitkatisvibing/server-side-rendering-server-side-website) | ... | ... | ... |
-| Kayleigh | [Sprint 8](https://github.com/Kayleighhhhh/server-side-rendering-server-side-website) | ... | ... | ... |
-| Roxy | [Sprint 8](https://github.com/Rox-Codelabs/server-side-rendering-server-side-website) | ... | ... | ... |
-| Thomas | [Sprint 8](https://github.com/ThomasSeisveld/server-side-rendering-server-side-website) | ... | ... | ... |
 
 
