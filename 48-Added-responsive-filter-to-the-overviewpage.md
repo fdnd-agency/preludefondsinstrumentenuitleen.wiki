@@ -1,9 +1,16 @@
 # All tests 
 
 ## Accessibility test
-By using Lighthouse to tests the accessibility I noticed the score was slightly lower than the other scores, indicating that some improvements are still needed. The accessibility issues will be reviewed and improved to make the website more accessible. Improvements include adding appropriate labels to form elements.
+By using Lighthouse to test accessibility, I noticed that the accessibility score was slightly lower than the other scores, indicating that some improvements were still needed. Therefore, I added a label to the select element and made it visually hidden so that it remains accessible to screen readers.
+
+Before:
 
 <img width="850" height="484" alt="Scherm­afbeelding 2026-10-21 om 09 45 44" src="https://github.com/user-attachments/assets/1aa0d640-e5fc-4b10-8a18-4652d2517f89" />
+
+After: 
+
+<img width="850" height="484" alt="Scherm­afbeelding 2026-10-21 om 09 46 15" src="https://github.com/user-attachments/assets/0702f4dd-9d6d-4527-b813-c4149fb2586a" />
+
 
 
 ## Performance test
