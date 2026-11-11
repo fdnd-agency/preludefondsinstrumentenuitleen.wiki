@@ -26,3 +26,12 @@ This improvement is also for the textarea component.
 This form uses the same elements as in the damageform and is still responsive after the accessibility improvements.
 
 <img width="369" height="552" alt="afbeelding" src="https://github.com/user-attachments/assets/addc3400-f57b-44f8-b257-4dd5e585c46f" />
+
+## Performance
+
+I checked the perfomance of this page with a lighthouse test.
+
+<img width="547" height="571" alt="afbeelding" src="https://github.com/user-attachments/assets/f753b614-bd2f-476b-8dc5-d6a63abaa7c4" />
+
+<img width="597" height="391" alt="afbeelding" src="https://github.com/user-attachments/assets/404cfbea-f2ab-451d-b4a4-289409ae8d90" />
+
