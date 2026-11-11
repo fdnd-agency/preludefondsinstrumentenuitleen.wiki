@@ -2,6 +2,11 @@
 
 ## HTML validation
 
+The only issue with the html is head is missing a title.
+
+<img width="1828" height="475" alt="afbeelding" src="https://github.com/user-attachments/assets/6c53793d-b9c3-49f7-971e-2ac302787b3e" />
+
+
 ## Accessibility 
 
 This issue brings new accessibility improvements to the form inputs by making it more clear when an input is required.
@@ -17,3 +22,7 @@ After:
 This improvement is also for the textarea component.
 
 ## Responsive 
+
+This form uses the same elements as in the damageform and is still responsive after the accessibility improvements.
+
+<img width="369" height="552" alt="afbeelding" src="https://github.com/user-attachments/assets/addc3400-f57b-44f8-b257-4dd5e585c46f" />
