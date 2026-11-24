@@ -10,7 +10,7 @@ I did notice I forgot to add a prefers reduced motion on the scroll behavior so 
 
 to-do
 
-1. Add prefers reduced motion
+1. ~~Add prefers reduced motion~~
 
 
 ## Progressive Enhancement
@@ -19,8 +19,8 @@ The carousel uses JS to move it when clicking the arrows. When clicking the arro
 
 to-do
 
-1. Only show arrows when they work
-2. Make carousel work on desktop without js
+1. ~~Only show arrows when they work~~
+2. ~~Make carousel work on desktop without js~~
 
 ## Responsive Design 
 
@@ -34,5 +34,5 @@ On desktop there should be more white space between the carousel and the detail 
 
 to-do
 
-1. More white space
+1. ~~More white space~~
 
