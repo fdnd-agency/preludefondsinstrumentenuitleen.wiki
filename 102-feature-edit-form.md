@@ -13,6 +13,13 @@ The new error message is in red to show its an error and is between the label an
 
 <img width="678" height="190" alt="image" src="https://github.com/user-attachments/assets/643e659c-8235-44db-8b29-344b7a12a0ac" />
 
+### Accessibility improvement
+
+Now when putting in a wrong name it will check if you changed it and make the border color red if you did not change it yet.
+
+<img width="296" height="163" alt="image" src="https://github.com/user-attachments/assets/c93ab10c-a32c-4ef7-a3db-d048f59f50c5" />
+
+
 
 ## Responsive design test
 
