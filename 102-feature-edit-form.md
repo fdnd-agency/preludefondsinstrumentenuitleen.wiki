@@ -24,6 +24,13 @@ This is on 360px width.
 
 <img width="451" height="177" alt="image" src="https://github.com/user-attachments/assets/e2367eed-3c10-4830-a58d-12f54d3c654a" />
 
+### Text-wrap fix
+
+The error message now wraps when its too long to display on 1 row. Fixed in [this commit](https://github.com/fdnd-agency/preludefondsinstrumentenuitleen/pull/118/commits/6822c454b19f03163876f757fd864f0c0f6e2ab4).
+
+<img width="358" height="166" alt="image" src="https://github.com/user-attachments/assets/91fd22eb-e531-48a1-9901-63a1cb60d190" />
+
+
 
 ## Performance test
 
